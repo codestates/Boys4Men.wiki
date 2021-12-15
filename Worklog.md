@@ -7,16 +7,14 @@
 *  프로젝트 전체적인 흐름 및 태스크 관리
 *  전체적인 앱 디자인 및 비즈니스 로직 flow 설계
 * Back
-** 유저 컨트롤러
-** 로그인,로그아웃 기능
-** 회원가입 기능
+*  유저 컨트롤러
+*  로그인,로그아웃 기능
+*  회원가입 기능
 
 
-<details>
-<summary>공윤배</summary>
-<div markdown="1">
-*Position: Back-End
-**Stack: NODE js, EXPRESS, MYSql, Sequelize
+
+### 공윤배
+* Stack: NODE js, EXPRESS, MYSql, Sequelize
 Contributions
 Basic
 아이디어 기획
