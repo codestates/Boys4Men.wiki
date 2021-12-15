@@ -1,5 +1,4 @@
 ### 황석재
-<details></details>
 * Position: Back-End
 * Stack: NODE js, EXPRESS, MYSql, Sequelize
 * Contributions
