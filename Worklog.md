@@ -15,7 +15,7 @@ Back
 로그아웃 기능
 </details>
 
-<detail></detail>
+##
 
 <details>
 <summary>공윤배</summary>
