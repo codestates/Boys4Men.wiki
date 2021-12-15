@@ -39,7 +39,7 @@ Basic
 아이디어 기획
 전체적인 앱 디자인 및 비즈니스 로직 flow 설계
 Front
-app 페이지 레이아웃 구현
+공연장 지도 레이아웃 구현
 Overlay Modal을 통한 login, 회원가입 적용
 </div>
 </details>
