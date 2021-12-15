@@ -1,4 +1,5 @@
-#황석재
+<details>
+황석재
 <div markdown="1">
 *Position: Back-End
 **Stack: NODE js, EXPRESS, MYSql, Sequelize
