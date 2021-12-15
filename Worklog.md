@@ -1,7 +1,4 @@
-<details>
-<summary>황석재</summary>
-<div markdown="1"></div>
-</details>
+### 황석재
 * Position: Back-End
 ** Stack: NODE js, EXPRESS, MYSql, Sequelize
 * Contributions
