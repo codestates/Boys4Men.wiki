@@ -1,6 +1,7 @@
 <details>
 <summary>황석재</summary>
 <div markdown="1"></div>
+</details>
 * Position: Back-End
 ** Stack: NODE js, EXPRESS, MYSql, Sequelize
 * Contributions
@@ -12,7 +13,7 @@
 *** 유저 컨트롤러
 *** 로그인,로그아웃 기능
 *** 회원가입 기능
-</details>
+
 
 <details>
 <summary>공윤배</summary>
