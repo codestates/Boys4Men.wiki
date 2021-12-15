@@ -1,6 +1,6 @@
 ### 황석재
 * Position: Back-End
-* Stack: NODE js, EXPRESS, MYSql, Sequelize
+* Stack: Node.js, Express, MySQL, Sequelize
 * Contributions
 * Basic
 >* 아이디어 기획
@@ -13,7 +13,7 @@
 
 ### 공윤배
 * Position: Back-End
-* Stack: NODE js, EXPRESS, MYSql, Sequelize
+* Stack: Node.js, Express, MySQL, Sequelize
 * Contributions
 * Basic
 >* 아이디어 기획
