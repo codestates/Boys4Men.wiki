@@ -3,9 +3,9 @@
 * Stack: NODE js, EXPRESS, MYSql, Sequelize
 * Contributions
 * Basic
-** 아이디어 기획
-** 프로젝트 전체적인 흐름 및 태스크 관리
-** 전체적인 앱 디자인 및 비즈니스 로직 flow 설계
+*  아이디어 기획
+*  프로젝트 전체적인 흐름 및 태스크 관리
+*  전체적인 앱 디자인 및 비즈니스 로직 flow 설계
 * Back
 ** 유저 컨트롤러
 ** 로그인,로그아웃 기능
