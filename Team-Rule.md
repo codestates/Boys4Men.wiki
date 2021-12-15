@@ -23,6 +23,8 @@
 * 위 링크의 룰에서 오직 한 가지만 예외입니다. 세미 콜론 사용을 허용합니다.
 
 ## 브랜치 이름 형식
+https://github.com/codestates/Memory.log-Client/wiki/%F0%9F%9B%A0#:~:text=%EC%A2%85%EB%A5%98,%EB%A9%94%EC%9D%B8%EC%97%90%20%EB%B3%91%ED%95%A9
+
 ![](https://user-images.githubusercontent.com/61301574/131607944-412f6d1e-b851-4d0a-9e2b-2eff09bc9e5e.jpeg)
 
 
