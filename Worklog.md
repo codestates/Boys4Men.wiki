@@ -13,6 +13,7 @@ Back
 로그인 기능
 회원가입 기능
 로그아웃 기능
+</details>
 
 <details>
 <summary>공윤배</summary>
@@ -28,6 +29,7 @@ Back
 로그인 기능
 회원가입 기능
 로그아웃 기능
+</details>
 
 <details>
 <summary>강현규</summary>
@@ -41,6 +43,7 @@ Basic
 Front
 app 페이지 레이아웃 구현
 Overlay Modal을 통한 login, 회원가입 적용
+</details>
 
 <details>
 <summary>노학민</summary>
@@ -54,3 +57,4 @@ Basic
 Front
 app 페이지 레이아웃 구현
 Overlay Modal을 통한 login, 회원가입 적용
+</details>
