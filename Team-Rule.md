@@ -9,9 +9,6 @@
 6. 본문은 50자마다 줄을 바꿔주세요.
 7. 본문은 어떻게 변경했는지 보다 무엇을 변경했는지, 왜 변경했는지 에 맞추어 작성하세요.
 
-* 예시
-Feat: Add get data api function
-!BREAKING CHANGE: change API arguments
 
 ##Lint 규칙
 ###semistandard 를 따릅니다.
