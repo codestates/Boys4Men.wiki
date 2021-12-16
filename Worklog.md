@@ -1,3 +1,4 @@
+###
 ### 황석재
 * Position: Back-End
 * Stack: Node.js, Express, MySQL, Sequelize
@@ -11,6 +12,7 @@
 >* 로그인,로그아웃 기능
 >* 회원가입 기능
 
+###
 ### 공윤배
 * Position: Back-End
 * Stack: Node.js, Express, MySQL, Sequelize
@@ -24,6 +26,7 @@
 >* 회원가입 기능
 >* 로그아웃 기능
 
+###
 ### 강현규
 * Position: Front-End
 * Stack: React-Native, React-Hooks, React-Navigation, React-Native-Element
@@ -35,6 +38,7 @@
 >* 공연장 지도 레이아웃 구현
 >* Overlay Modal을 통한 login, 회원가입 적용
 
+###
 ### 노학민
 * Position: Front-End
 * Stack: React-Native, React-Hooks, React-Navigation, React-Native-Element
