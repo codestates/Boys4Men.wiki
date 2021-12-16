@@ -1,4 +1,4 @@
-###
+##
 ### 황석재
 * Position: Back-End
 * Stack: Node.js, Express, MySQL, Sequelize
@@ -12,7 +12,7 @@
 >* 로그인,로그아웃 기능
 >* 회원가입 기능
 
-###
+##
 ### 공윤배
 * Position: Back-End
 * Stack: Node.js, Express, MySQL, Sequelize
