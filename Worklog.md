@@ -1,4 +1,7 @@
 ### 황석재
+<a href="https://github.com/rkstpwlwo">
+https://camo.githubusercontent.com/1d3bcc2b916876e…f722d7468652d6261646765266c6f676f3d4769744875622f
+</a>
 * Position: Back-End
 * Stack: Node.js, Express, MySQL, Sequelize
 * Contributions
