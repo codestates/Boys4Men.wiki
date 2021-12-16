@@ -1,5 +1,5 @@
 ### 황석재
-* GitHub ID: rkstpwlwo@gmail.com
+* GitHub ID: rkstpwlwo
 * Position: Back-End
 * Stack: Node.js, Express, MySQL, Sequelize
 * Contributions
