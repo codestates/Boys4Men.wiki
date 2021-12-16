@@ -40,6 +40,7 @@
 
 ##
 ### 노학민
+* GitHub ID: haagmin5382
 * Position: Front-End
 * Stack: React-Native, React-Hooks, React-Navigation, React-Native-Element
 * Contributions
