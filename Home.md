@@ -2,7 +2,8 @@
 
 ## LOGO
 
-M-Music
+<img width="364" alt="스크린샷 2021-12-17 오전 4 05 50" src="https://user-images.githubusercontent.com/78368140/146433108-ebacbcc7-ed46-4a44-8bf3-0b00cffa0e50.png">
+
 
 
 ## About
