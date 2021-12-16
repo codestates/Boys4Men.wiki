@@ -1,1 +1,1 @@
-*<src="https://github.com/codestates/Boys4Men/wiki/Team-Rule"/>Worklog
+<src="https://github.com/codestates/Boys4Men/wiki/Team-Rule"/>Worklog
