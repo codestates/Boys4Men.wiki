@@ -1,3 +1,1 @@
-### 황석재
-
-<src="https://github.com/codestates/Boys4Men/wiki/Team-Rule">
+*<src="https://github.com/codestates/Boys4Men/wiki/Team-Rule"/>Worklog
