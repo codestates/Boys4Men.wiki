@@ -1,5 +1,5 @@
 ### 황석재
-* GitHub ID: rkstpwlwo
+* GitHub ID: rkstpwlwo@gmail.com
 * Position: Back-End
 * Stack: Node.js, Express, MySQL, Sequelize
 * Contributions
@@ -14,6 +14,7 @@
 
 ##
 ### 공윤배
+* GitHub ID: kongyb08@naver.com
 * Position: Back-End
 * Stack: Node.js, Express, MySQL, Sequelize
 * Contributions
@@ -28,6 +29,7 @@
 
 ##
 ### 강현규
+* GitHub ID: a01098958837@gmail.com
 * Position: Front-End
 * Stack: React-Native, React-Hooks, React-Navigation, React-Native-Element
 * Contributions
@@ -40,7 +42,7 @@
 
 ##
 ### 노학민
-* GitHub ID: haagmin5382
+* GitHub ID: itworker5382@gmail.com
 * Position: Front-End
 * Stack: React-Native, React-Hooks, React-Navigation, React-Native-Element
 * Contributions
