@@ -2,7 +2,8 @@
 
 ## LOGO
 
-<img width="364" alt="Logo 아이디어" src="https://user-images.githubusercontent.com/78368140/146499669-e09f4047-d4ad-4065-bbae-5a64a5939655.png">
+![m-music-logo](https://user-images.githubusercontent.com/78368140/146508807-edabf1e9-c9b5-4fea-a0e2-877c857e72a9.png)
+
 
 ## About
 
