@@ -45,7 +45,9 @@
 * Advanced
 > * 추천 음악관련 공연 정보 및 공연장 위치 안내지도
 
-## API
+## API Document
+<a href=https://documenter.getpostman.com/view/17359719/UVR8pTKq>M-Music API Document</a>
+
 * 프로젝트 요구사항
 * Bare minimum requirements
 > * user : 회원가입, 로그인, 로그아웃, 회원정보 조회 및 수정, 탈퇴
