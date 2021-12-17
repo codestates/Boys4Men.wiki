@@ -4,7 +4,7 @@
 * Stack: Node.js, Express, MySQL, Sequelize
 * Contributions
 * Basic
->* 아이디어 기획
+>* 아이디어 기획 (공통)
 >* 프로젝트 전체적인 흐름 및 태스크 관리 (팀 Leading)
 >* 전체적인 앱 디자인 및 비즈니스 로직 flow 설계 (공통)
 * 백엔드
@@ -21,7 +21,7 @@
 * Stack: Node.js, Express, MySQL, Sequelize
 * Contributions
 * Basic
->* 아이디어 기획
+>* 아이디어 기획 (공통)
 >* 전체적인 앱 디자인 및 비즈니스 로직 flow 설계 (공통)
 * 백엔드
 >* AWS 배포환경 구성(MySQL DB)
@@ -39,8 +39,8 @@
 * Stack: React-Native, React-Hooks, React-Navigation, React-Native-Element
 * Contributions
 * Basic
->* 아이디어 기획
->* 전체적인 앱 디자인 및 비즈니스 로직 flow 설계
+>* 아이디어 기획 (공통)
+>* 전체적인 앱 디자인 및 비즈니스 로직 flow 설계 (공통)
 * 프론트엔드
 >* 사이트 Home 관리
 >* MBTI 설문조사, 추천곡 리스트 페이지 구성
@@ -56,7 +56,7 @@
 * Stack: React-Native, React-Hooks, React-Navigation, React-Native-Element
 * Contributions
 * Basic
->* 아이디어 기획
+>* 아이디어 기획 (공통)
 >* 전체적인 앱 디자인 및 비즈니스 로직 flow 설계
 * 프론트엔드
 >* 사이트 Home 관리
