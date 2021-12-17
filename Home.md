@@ -2,7 +2,7 @@
 
 ## LOGO
 
-<img src="https://user-images.githubusercontent.com/78368140/146499458-9ba04451-105d-4594-a7f9-8ebf55b40d70.png"/>
+<img width="364" alt="Logo 아이디어" src="https://user-images.githubusercontent.com/78368140/146499669-e09f4047-d4ad-4065-bbae-5a64a5939655.png">
 
 ## About
 
