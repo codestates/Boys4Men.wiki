@@ -17,6 +17,7 @@
 
 ## DB schema
 <img width="940" alt="스크린샷 2021-12-16 오후 12 27 10" src="https://user-images.githubusercontent.com/78368140/146303249-b36a0bb6-1583-453f-acc2-84a8b7b2108f.png">
+
 <iframe width="560" height="315" src='https://dbdiagram.io/embed/61bff2113205b45b73c4bc23'> </iframe>
 
 ## Wireframe
