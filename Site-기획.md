@@ -16,7 +16,8 @@
 
 
 ## DB schema
-<img width="940" alt="스크린샷 2021-12-16 오후 12 27 10" src="https://user-images.githubusercontent.com/78368140/146303249-b36a0bb6-1583-453f-acc2-84a8b7b2108f.png">
+<img width="940" alt="스크린샷 2021-12-16 오후 12 27 10" src="https://user-images.githubusercontent.com/70005144/146706514-9d5f597f-c8c6-48fc-8b0e-5fcc8877c2c9.png">
+https://dbdiagram.io/d/61bff2113205b45b73c4bc23
 
 
 ## Wireframe
