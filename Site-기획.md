@@ -60,4 +60,4 @@
 > * 추천 음악관련 공연 정보 및 공연장 위치 안내지도 구현 예정
 
 ## FlowChart
-<img width="1200" alt="스크린샷 2021-12-17 오전 5 48 32" src="https://user-images.githubusercontent.com/78368140/146447044-42350467-fe96-48a9-ad56-129fc532b036.png">
+<img width="2000" alt="스크린샷 2021-12-17 오전 5 48 32" src="https://user-images.githubusercontent.com/78368140/146447044-42350467-fe96-48a9-ad56-129fc532b036.png">
