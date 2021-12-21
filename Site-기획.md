@@ -55,7 +55,7 @@
 <br />
 
 ## API Document
-<a href=https://documenter.getpostman.com/view/17359719/UVR8pTKq>**[ _M-Music_ API Document 링크 ]**</a>
+<a href=https://documenter.getpostman.com/view/17359719/UVR8pTKq>**[ _M-Music_  API Document 링크 ]**</a>
 
 * 프로젝트 요구사항
 * Bare minimum requirements
