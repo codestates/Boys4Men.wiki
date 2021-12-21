@@ -13,12 +13,13 @@
 * Advanced
 > * MBTI 유형별 추천 음악 관련 공연 정보 및 공연장 위치 안내 지도 추가 예정 (별도 API 이용, 위치 기반)
 
-
+<br />
 
 ## DB schema
 <img width="940" alt="스크린샷 2021-12-16 오후 12 27 10" src="https://user-images.githubusercontent.com/70005144/146706514-9d5f597f-c8c6-48fc-8b0e-5fcc8877c2c9.png">
 <a href="https://dbdiagram.io/d/61bff2113205b45b73c4bc23">DB Schema</a>
 
+<br />
 
 ## Wireframe
 <img width="960" alt="1" src="https://user-images.githubusercontent.com/78368140/146443591-ec740488-51b4-4a35-bbee-d1ca8e085ce6.png">
@@ -32,6 +33,7 @@
 <img width="959" alt="11" src="https://user-images.githubusercontent.com/78368140/146447720-c7963de1-eb37-4b71-a716-e43d8c15df88.png">
 <img width="961" alt="12" src="https://user-images.githubusercontent.com/78368140/146447759-f71eab02-35b2-4aef-9870-6590a17c8fc2.png">
 
+<br />
 
 ## UI Design
 * 프로젝트 요구사항
@@ -40,12 +42,16 @@
 * Advanced
 > * 추천 음악관련 공연 정보 및 공연장 위치 안내지도
 
+<br />
+
 ## Final App View
 * 프로젝트 요구사항
 * Bare minimum requirements
 > * MBTI 유형 검사 및 맞춤형 추천곡 제공 (핵심 feature)
 * Advanced
 > * 추천 음악관련 공연 정보 및 공연장 위치 안내지도
+
+<br />
 
 ## API Document
 <a href=https://documenter.getpostman.com/view/17359719/UVR8pTKq>**[ M-Music API Document 링크 ]**</a>
@@ -58,6 +64,8 @@
 > * genre : 전체 장르 리스트, mbti 유형별 추천 장르
 * Advanced
 > * 추천 음악관련 공연 정보 및 공연장 위치 안내지도 구현 예정
+
+<br />
 
 ## FlowChart
 <img width="1044" alt="스크린샷 2021-12-17 오전 5 48 32" src="https://user-images.githubusercontent.com/78368140/146447044-42350467-fe96-48a9-ad56-129fc532b036.png">
