@@ -2,8 +2,8 @@
 
 ## LOGO
 
-![m-music-logo](https://user-images.githubusercontent.com/78368140/146508807-edabf1e9-c9b5-4fea-a0e2-877c857e72a9.png){: width="50%" 
- height="50%"}
+![m-music-logo](https://user-images.githubusercontent.com/78368140/146508807-edabf1e9-c9b5-4fea-a0e2-877c857e72a9.png){: width="100" 
+ height="100"}
 
 
 ## About
