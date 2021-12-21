@@ -20,6 +20,7 @@
 <a href="https://dbdiagram.io/d/61bff2113205b45b73c4bc23">[ DB Schema 링크 ]</a>
 
 <br />
+<br />
 
 ## Wireframe
 <img width="960" alt="1" src="https://user-images.githubusercontent.com/78368140/146443591-ec740488-51b4-4a35-bbee-d1ca8e085ce6.png">
